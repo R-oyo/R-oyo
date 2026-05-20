@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:388bfd&height=160&section=header&text=Ramiro%20Royo&fontSize=42&fontColor=e6edf3&fontAlignY=55&animation=fadeIn" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1200&color=388BFD&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=50&lines=AppSec+%26+IT+Risk+%7C+Security+Tools+Developer;log+analysis+%E2%86%92+risk+tickets+%E2%86%92+compliance+monitoring)](https://github.com/R-oyo)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1200&color=93C47D&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=50&lines=AppSec+%26+IT+Risk+%7C+Security+Tools+Developer;log+analysis+%E2%86%92+risk+tickets+%E2%86%92+compliance+monitoring)](https://github.com/R-oyo)
 
 </div>
 
