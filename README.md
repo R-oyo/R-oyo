@@ -99,7 +99,7 @@ Desarrollador con foco en seguridad, construyo herramientas que automatizan las 
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=388bfd)](https://linkedin.com/in/ramiro-royo)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=388bfd)](https://www.linkedin.com/in/ramiro-javier-royo/)
 [![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=f85149)](mailto:ramirojavier.royo@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:388bfd,50:1f6feb,100:0d1117&height=100&section=footer" width="100%"/>
