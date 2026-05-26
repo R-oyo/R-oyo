@@ -97,12 +97,6 @@ Desarrollador con foco en seguridad, construyo herramientas que automatizan las 
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=R-oyo&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=388bfd&icon_color=388bfd&text_color=e6edf3&count_private=true)](https://github.com/R-oyo)
-&nbsp;&nbsp;
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=R-oyo&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=388bfd&text_color=e6edf3&langs_count=6)](https://github.com/R-oyo)
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=R-oyo&theme=github-dark-blue&hide_border=true&background=0d1117&ring=388bfd&fire=f85149&currStreakLabel=388bfd)](https://github.com/R-oyo)
-
 <br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=388bfd)](https://linkedin.com/in/ramiro-royo)
