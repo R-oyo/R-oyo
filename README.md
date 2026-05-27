@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:388bfd&height=160&section=header&text=Ramiro%20Royo&fontSize=42&fontColor=e6edf3&fontAlignY=55&animation=fadeIn" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1200&color=93C47D&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=50&lines=AppSec+%26+IT+Risk+%7C+Security+Tools+Developer;log+analysis+%E2%86%92+risk+tickets+%E2%86%92+compliance+monitoring)](https://github.com/R-oyo)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1200&color=388BFD&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=50&lines=AppSec+%26+IT+Risk+%7C+Security+Tools+Developer;recon+%E2%86%92+log+analysis+%E2%86%92+risk+tickets+%E2%86%92+compliance)](https://github.com/R-oyo)
 
 </div>
 
@@ -13,12 +13,13 @@
 
 <br>
 
-Security-focused developer building tools that automate the repetitive parts of AppSec and IT Risk work — log triage, compliance tracking, ticket management. I ship things that solve real problems, not demos.
+Security-focused developer building tools that automate the repetitive parts of AppSec and IT Risk work — recon, log triage, compliance tracking, ticket management. I ship things that solve real problems, not demos.
 
 ### Cybersecurity Projects
 
 | | Project | What it does |
 |-|---------|-------------|
+| 🔎 | [**osint-recon**](https://github.com/R-oyo/osint-recon) | Passive domain recon: DNS, WHOIS, subdomain discovery (crt.sh), TLS analysis, security headers score, email security (SPF/DKIM/DMARC), tech fingerprinting, Wayback Machine. JSON + HTML reports. `Python` |
 | 🖥️ | [**security-ops-lab**](https://github.com/R-oyo/security-ops-lab) | Integrated dashboard: scan logs → auto-create risk tickets → track compliance. Ships as a Windows `.exe` via GitHub Actions. `Python · Flask · SQLite` |
 | 📋 | [**log-analyzer**](https://github.com/R-oyo/log-analyzer) | Detects brute force, privilege escalation, SQLi, and attack tools in auth.log, Windows Event Log, and access.log — no SIEM needed. `Python` |
 | 🎫 | [**ticket-risk-tracker**](https://github.com/R-oyo/ticket-risk-tracker) | Risk ticket CLI with enforced state machine, SLO countdown by severity, and immutable audit trail. Models ServiceNow AR workflows. `Python · SQLite` |
@@ -57,12 +58,13 @@ Security-focused developer building tools that automate the repetitive parts of 
 
 <br>
 
-Desarrollador con foco en seguridad, construyo herramientas que automatizan las partes repetitivas del trabajo de AppSec e IT Risk — triaje de logs, seguimiento de compliance, gestión de tickets. Publico cosas que resuelven problemas reales.
+Desarrollador con foco en seguridad, construyo herramientas que automatizan las partes repetitivas del trabajo de AppSec e IT Risk — reconocimiento, triaje de logs, seguimiento de compliance, gestión de tickets. Publico cosas que resuelven problemas reales.
 
 ### Proyectos de Ciberseguridad
 
 | | Proyecto | Qué hace |
 |-|---------|----------|
+| 🔎 | [**osint-recon**](https://github.com/R-oyo/osint-recon) | Reconocimiento pasivo de dominios: DNS, WHOIS, subdominios vía crt.sh, análisis TLS, score de security headers, email security (SPF/DKIM/DMARC), fingerprinting de tecnologías, Wayback Machine. Reportes JSON + HTML. `Python` |
 | 🖥️ | [**security-ops-lab**](https://github.com/R-oyo/security-ops-lab) | Dashboard integrado: analiza logs → crea tickets de riesgo automáticamente → muestra compliance. Se distribuye como `.exe` para Windows via GitHub Actions. `Python · Flask · SQLite` |
 | 📋 | [**log-analyzer**](https://github.com/R-oyo/log-analyzer) | Detecta fuerza bruta, escalada de privilegios, SQLi y herramientas de ataque en auth.log, Windows Event Log y access.log — sin necesitar un SIEM. `Python` |
 | 🎫 | [**ticket-risk-tracker**](https://github.com/R-oyo/ticket-risk-tracker) | CLI de tickets de riesgo con máquina de estados, countdown de SLO por severidad y audit trail inmutable. Replica flujos de ServiceNow AR. `Python · SQLite` |
@@ -96,6 +98,12 @@ Desarrollador con foco en seguridad, construyo herramientas que automatizan las 
 ---
 
 <div align="center">
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=R-oyo&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=388bfd&icon_color=388bfd&text_color=e6edf3&count_private=true)](https://github.com/R-oyo)
+&nbsp;&nbsp;
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=R-oyo&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=388bfd&text_color=e6edf3&langs_count=6)](https://github.com/R-oyo)
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=R-oyo&theme=github-dark-blue&hide_border=true&background=0d1117&ring=388bfd&fire=f85149&currStreakLabel=388bfd)](https://github.com/R-oyo)
 
 <br>
 
